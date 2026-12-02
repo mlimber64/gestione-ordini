@@ -8,7 +8,7 @@ name: gestione-ordini
 
 services:
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     container_name: gestione-ordini-postgres
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-gestione_ordini}
