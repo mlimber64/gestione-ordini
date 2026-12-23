@@ -160,7 +160,7 @@ jobs:
           done
           # La copertura del frontend ha percorsi relativi a web/: SonarCloud li cerca dalla radice del repository
           sed -i 's#^SF:src/#SF:web/src/#' web/coverage/web/lcov.info
-      - uses: SonarSource/sonarqube-scan-action@v8
+      - uses: SonarSource/sonarqube-scan-action@v9
         if: env.SONAR_TOKEN != ''
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
